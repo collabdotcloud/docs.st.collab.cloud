@@ -2,6 +2,19 @@
 
 The list of changes and fixes in the Administration Console (admin-app)
 
+#### 2026-07-28
+
+The Administration Console has been updated to the latest versions of the underlying web technologies. This is mostly behind-the-scenes maintenance, but there are a couple of things you may notice.
+
+**Updated**
+
+- Refreshed look and feel. Buttons, menus, form fields and tables have been restyled. All pages work the same as before.
+- New date picker. Choosing a date now uses an updated calendar. Dates are still entered and displayed as DD/MM/YYYY.
+
+**Fixed**
+
+- The Report page no longer comes up blank when one or more organisations cannot be read.
+
 #### 2026-01-07
 
 - Minor lookup bug corrected
