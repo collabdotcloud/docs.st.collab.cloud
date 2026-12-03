@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -792,6 +792,39 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#2026-12-02" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2026-12-02
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2026-10-26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2026-10-26
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2026-07-28" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2026-07-28
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#2026-01-07" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1184,6 +1217,41 @@
 
 <h1 id="administration-console-latest-changes">Administration Console - Latest Changes<a class="headerlink" href="#administration-console-latest-changes" title="Permanent link">&para;</a></h1>
 <p>The list of changes and fixes in the Administration Console (admin-app)</p>
+<h4 id="2026-12-02">2026-12-02<a class="headerlink" href="#2026-12-02" title="Permanent link">&para;</a></h4>
+<p><strong>Added</strong></p>
+<ul>
+<li>Health Check page in the menu. Shows whether each service behind the Administration Console (directory, login, Connections, ticketing, mail) is reachable. Organisation admins see the status of each service.</li>
+</ul>
+<p><strong>Updated</strong></p>
+<ul>
+<li>The licence filter on the user list is kept when you open a user and go back.</li>
+</ul>
+<h4 id="2026-10-26">2026-10-26<a class="headerlink" href="#2026-10-26" title="Permanent link">&para;</a></h4>
+<p><strong>Added</strong></p>
+<ul>
+<li>Filter the user list by licence type, for example to see everyone with a Sametime licence. Selecting all users then selects only the filtered ones.</li>
+</ul>
+<p><strong>Updated</strong></p>
+<ul>
+<li>Sametime access is now granted and removed together with the user's Sametime licence, including when a user is deactivated or reactivated.</li>
+</ul>
+<p><strong>Fixed</strong></p>
+<ul>
+<li>Giving a Connections licence back to a user who had one before now reactivates their existing Connections profile, with their email address, instead of failing.</li>
+<li>When adding a Connections licence fails, the message now says why instead of "Something went wrong".</li>
+</ul>
+<h4 id="2026-07-28">2026-07-28<a class="headerlink" href="#2026-07-28" title="Permanent link">&para;</a></h4>
+<p>The Administration Console has been updated to the latest versions of the underlying web technologies. This is mostly behind-the-scenes maintenance, but there are a couple of things you may notice.</p>
+<p><strong>Updated</strong></p>
+<ul>
+<li>Refreshed look and feel. Buttons, menus, form fields and tables have been restyled. All pages work the same as before.</li>
+<li>New date picker. Choosing a date now uses an updated calendar. Dates are still entered and displayed as DD/MM/YYYY.</li>
+</ul>
+<p><strong>Fixed</strong></p>
+<ul>
+<li>The Report page no longer comes up blank when one or more organisations cannot be read.</li>
+<li>The Downloads page works again.</li>
+</ul>
 <h4 id="2026-01-07">2026-01-07<a class="headerlink" href="#2026-01-07" title="Permanent link">&para;</a></h4>
 <ul>
 <li>Minor lookup bug corrected</li>
