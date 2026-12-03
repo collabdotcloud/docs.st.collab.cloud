@@ -2,6 +2,45 @@
 
 The list of changes and fixes in the Administration Console (admin-app)
 
+#### 2026-12-02
+
+**Added**
+
+- Health Check page in the menu. Shows whether each service behind the Administration Console (directory, login, Connections, ticketing, mail) is reachable. Organisation admins see the status of each service.
+
+**Updated**
+
+- The licence filter on the user list is kept when you open a user and go back.
+
+#### 2026-10-26
+
+**Added**
+
+- Filter the user list by licence type, for example to see everyone with a Sametime licence. Selecting all users then selects only the filtered ones.
+
+**Updated**
+
+- Sametime access is now granted and removed together with the user's Sametime licence, including when a user is deactivated or reactivated.
+
+**Fixed**
+
+- Giving a Connections licence back to a user who had one before now reactivates their existing Connections profile, with their email address, instead of failing.
+- When adding a Connections licence fails, the message now says why instead of "Something went wrong".
+
+#### 2026-07-28
+
+The Administration Console has been updated to the latest versions of the underlying web technologies. This is mostly behind-the-scenes maintenance, but there are a couple of things you may notice.
+
+**Updated**
+
+- Refreshed look and feel. Buttons, menus, form fields and tables have been restyled. All pages work the same as before.
+- New date picker. Choosing a date now uses an updated calendar. Dates are still entered and displayed as DD/MM/YYYY.
+
+**Fixed**
+
+- The Report page no longer comes up blank when one or more organisations cannot be read.
+- The Downloads page works again.
+
 #### 2026-01-07
 
 - Minor lookup bug corrected
