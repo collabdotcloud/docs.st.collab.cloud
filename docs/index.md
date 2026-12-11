@@ -28,7 +28,7 @@ For more information about our Cloud Offerings visit [collab.cloud](https://coll
 
 * From low-code to pro-code, HCL Domino is the only rapid application development platform that allows your business to build applications and processes that last to solve any challenge, fast, from IT to business. From creating simple marketing registration forms to building an entire CRM system, HCL Domino does it all.
 * Make your apps mobile with zero effort with HCL Nomad.
-* Build apps 60-70% faster, with HCL Domino Volt.
+* Build apps 60-70% faster, with HCL Domino Leap.
 * New, modern stack for more value and lower TCO.
 * Simplify Microsoft 365 integration with Active Directory syncing.
 
