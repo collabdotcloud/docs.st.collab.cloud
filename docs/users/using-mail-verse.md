@@ -1,4 +1,4 @@
-# ![Verse Logo](/assets/images/HCL_Verse.png){:height="28"} Using Mail & Verse
+# ![Verse Logo](/assets/images/HCL_Verse_Master.png){:height="28"} Using Mail & Verse
 
 ### Using Mail
 
