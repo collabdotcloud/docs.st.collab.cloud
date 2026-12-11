@@ -2,7 +2,7 @@
 
 ## Connecting to __collab.cloud__ Sametime Chat
 
-*(Meetings coming soon)*
+For Sametime Meetings see [Getting Started with Sametime Meetings](using-sametime-meetings-gettingstarted.md).
 
 ### Web Browser
 

@@ -61,8 +61,6 @@ After restart the login page will appear. Put in your email address and password
 
 ### Using Sametime from Mobile & Table Devices
 
-Attention: As of now the iOS Sametime app is not working. The working app will be released by HCL end June 2020 !!
-
 The mobile app to be installed in HCL Sametime. It can be found in Android store as well as in Apple store for iOS devices.
 To enable mobile chat add a new Community and add the appropriate data there:
 

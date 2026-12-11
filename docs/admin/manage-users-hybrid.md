@@ -32,7 +32,7 @@ The Directory Sync process will detect changes in the Domino Directory and perfo
 * Modify basic name information for a user such as First/Last name, email address. (see Updating User Info)
 * Remove _Clustered Mail Cloud_ license from any users who have been deleted from the Domino Directory and set the user status to `Inactive`
 
-> ** The 3 minute Sync heartbeat is being rolled out during May 2021. This will be the default setting but may differ in your Organization. Please log a support ticket via [support@collab.cloud](mailto:support@collab.cloud) for more information.
+> ** The 3 minute Sync heartbeat is the default setting but may differ in your Organization. Please log a support ticket via [support@collab.cloud](mailto:support@collab.cloud) for more information.
 
 </br>
 After the sync process has created/updated the user in the Admin App - you can then set a password and (if required) assign a Connections or other license. </br></br>

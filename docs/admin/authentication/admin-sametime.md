@@ -6,7 +6,7 @@ Administration information for Sametime in the ThreeThirds *collab.cloud* enviro
 
 ## Client Setup using SAML Single Sign-On (SSO)
 
-If you have Notes Federated Login enabled with ThreeThirds Identity Provider (KeyCloak), you can configure your Users' Sametime clients to login automatically to ThreeThirds Multi-Tenant Sametime chat with no password.
+If you have Notes Federated Login enabled with ThreeThirds Identity Provider (KeyCloak), you can configure your Users' Sametime clients to login automatically to ThreeThirds Sametime chat with no password.
 
 > **Note:** If you are a hybrid customer (you maintain your own Domino mail environment) you will need to have SAML authentication with ThreeThirds enabled. See Federated Identity Authentication with SAML for more information.
 

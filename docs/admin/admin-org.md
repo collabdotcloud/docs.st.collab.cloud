@@ -17,8 +17,6 @@ Administrators can log into the _ThreeThirds Collaboration Admin_ app by clickin
 > Currently the _ThreeThirds Collaboration Admin_ app has limited functionality. The table below indicates management items that can be performed with the Admin App today.
 > Depending in your account type and environment - other functions may be performed in your on-premise Domino Directory, or by request to support at [support@collab.cloud](mailto:support@collab.cloud).
 
-_Keep watching this page as there will be weekly updates to the Documentation_
-
 |                                         | By Support Request | Admin App Now | Admin App Later | Not Supported |
 | --------------------------------------- | ------------------ | ------------- | --------------- | ------------- |
 | **Account settings**       |                    |               |                 |               |
