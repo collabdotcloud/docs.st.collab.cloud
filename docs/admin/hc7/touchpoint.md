@@ -10,7 +10,7 @@ To enable Touchpoint for your organisation, you will need to add a new Appregist
 
 ## Example
 
-This is an axample of such an extension for your reference.
+This is an example of such an extension for your reference.
 
 ```json
 {

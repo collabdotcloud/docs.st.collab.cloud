@@ -49,7 +49,7 @@ Please close all applications and do so if needed.
 
 ![login](/assets/images/screen-shots/connections/save-settings.png)
 
-### Add you Communities
+### Add your Communities
 
 As the list of communities was stored on the client they could not be migrated, you will have to add them again
 

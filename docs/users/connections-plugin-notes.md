@@ -5,7 +5,7 @@
 ### Where to find the software
 
 The Connections Addon Installer for Windows can be found on our [downloads page](../help/downloads.md)
-For Mac the Addon is allready inplemented in HCL Notes V12.
+For Mac the Addon is already implemented in HCL Notes V12.
 
 ### How to install the software
 
@@ -78,7 +78,7 @@ Open the Menu on the upper right corner of the window Files and you will find mo
 
 ![Install](/assets/images/screen-shots/connections-plugin/OptionConnectionsPlugin5.png)
 
-You can now add files by using drag and drop. This can be done to upload new documents to your files ore adding files for mail attachements.
+You can now add files by using drag and drop. This can be done to upload new documents to your files ore adding files for mail attachments.
 
 ![Install](/assets/images/screen-shots/connections-plugin/OptionConnectionsPlugin2.png)
 

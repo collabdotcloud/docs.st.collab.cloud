@@ -1,5 +1,5 @@
 The organisations "Report-to Chain" refers to the organisational tree in the organisation.
-It represents the organisational hirarchy and who has to report to whom and who is a manager of who.
+It represents the organisational hierarchy and who has to report to whom and who is a manager of who.
 
 The organisation Administrator can update the Report-to Chain for their organisation in
 the Admin-App. This can be done in two ways, either by uploading a CSV with the

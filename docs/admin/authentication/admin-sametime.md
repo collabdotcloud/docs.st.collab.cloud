@@ -1,6 +1,6 @@
 # ![Sametime Logo](/assets/images/HCL_Sametime_Master.png){:height="28"} Sametime Client Authentication
 
-Administraton information for Sametime in the ThreeThirds *collab.cloud* environment.
+Administration information for Sametime in the ThreeThirds *collab.cloud* environment.
 
 ---
 
@@ -33,7 +33,7 @@ To manually set up Sametime embedded client for Notes - configure the following 
 
 |Server||
 |-------|-------|
-|Host Server| Depnds on your tenant:<br/>`chat-threethirdseu.collab.cloud`|
+|Host Server| Depends on your tenant:<br/>`chat-threethirdseu.collab.cloud`|
 |Server Community Port| Depends on your tenant:<br/>`14802`|
 
 |Options||
@@ -86,7 +86,7 @@ To auto-configure settings for Sametime embedded client for all users using Marv
 |Use this server for awareness status lookup|-check enabled-|
 |Use canonical names for status lookup|-leave blank-|
 
-> Use the button `Set all Change Options to ∞` to set theese options to be persistent for all users.
+> Use the button `Set all Change Options to ∞` to set these options to be persistent for all users.
 
 ![MarvelClient ST 1](/assets/images/screen-shots/sametime/mc-set-st-1.png)
 

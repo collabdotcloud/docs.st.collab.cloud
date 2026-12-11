@@ -7,7 +7,7 @@ hide:
 
 **Q. Mobile login shows error**
 
-After successfull login, the following message is displayed:
+After successful login, the following message is displayed:
 ![Client disabled](/assets/images/faq/client_disabled.png)
 
 **A.** You're still using the MultiTenant environment.
@@ -71,7 +71,7 @@ The maximum allowed upload size is 2000MB.
 
 ![id-comparison](/assets/images/screen-shots/admin/id-comparison.png)
 
-**A.** Yes, this is correct. As you can see in the above screenshot, SmartCloud IDs weren't consistent regarding length. We decided to use a more technical but consistent pattern. As a side effect, you can easely distinguish between migrated and new users.
+**A.** Yes, this is correct. As you can see in the above screenshot, SmartCloud IDs weren't consistent regarding length. We decided to use a more technical but consistent pattern. As a side effect, you can easily distinguish between migrated and new users.
 
 **Q. How do I remove Connections Cloud from my Windows Connector?**
 

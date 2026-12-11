@@ -26,7 +26,7 @@ Confirm with **_Create_**
 
 ![install](/assets/images/screen-shots/mail/macplugin5.jpg)
 
-### Add you Communities
+### Add your Communities
 
 As the list of communities was stored on the client they could not be migrated, you will have to add them again
 

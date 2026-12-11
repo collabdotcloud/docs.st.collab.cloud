@@ -47,7 +47,7 @@ The default behaviour of the HCL Connections Desktop Plugin for Windows is to ma
 
 4. Delete the LFFiles directory at `C:\Users\%USERNAME%\LFFiles` .
 
-5. Delete the contents of the Windows temp diretory: `C:\Users\%USERNAME%\AppData\Local\Temp`
+5. Delete the contents of the Windows temp directory: `C:\Users\%USERNAME%\AppData\Local\Temp`
 6. Delete the following registry keys and everything under them.
 
     1. `HKEY_CURRENT_USER\SOFTWARE\IBM\Social Connectors`
