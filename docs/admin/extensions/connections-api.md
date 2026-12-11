@@ -227,13 +227,13 @@ URL=https://threethirdseu.collab.cloud
 TOKEN_ENDPOINT=https://logineu.collab.cloud
 
 DATA="grant_type=password&client_id=$CLIENT_ID&client_secret=$CLIENT_SECRET&password=$PASSWORD&username=$USERNAME"
-curl -o req1.json -k -H "Content-Type: application/x-www-form-urlencoded" --data $DATA $TOKEN_ENDPOINT/auth/realms/threet/protocol/openid-connect/token -X POST
+curl -o req1.json -H "Content-Type: application/x-www-form-urlencoded" --data $DATA $TOKEN_ENDPOINT/auth/realms/threet/protocol/openid-connect/token -X POST
 
 TOKEN=`jq '.access_token' req1.json`
 TOKEN2=${TOKEN%\"}
 TOKEN2=${TOKEN2#\"}
-NONCE=`curl -k -H "Authorization: Bearer $TOKEN2" $URL/files/oauth/api/nonce -X GET -c cookies.txt`
-curl -o myuserlibrary.xml -b cookies.txt -k $URL/files/basic/api/myuserlibrary/feed?includePath=true&includeQuota=true&ps=10&sortBy=updated 
+NONCE=`curl -H "Authorization: Bearer $TOKEN2" $URL/files/oauth/api/nonce -X GET -c cookies.txt`
+curl -o myuserlibrary.xml -b cookies.txt $URL/files/basic/api/myuserlibrary/feed?includePath=true&includeQuota=true&ps=10&sortBy=updated 
 
 ```
 
