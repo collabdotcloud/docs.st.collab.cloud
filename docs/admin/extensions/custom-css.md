@@ -63,7 +63,7 @@ Steps:
 }
 ```
 
-This json is used to register the customization in the [app registry](/admin/appreg).
+This json is used to register the customization in the [app registry](appreg.md).
 A reference and examples are located in [HCL Connections UI components](https://github.com/HCL-TECH-SOFTWARE/connections-ui-docs){target="_blank"}
 
 ### Result

@@ -6,7 +6,7 @@ Watch [this](https://www.youtube.com/watch?v=W3U4nkSGoDQ){target="_blank"} video
 
 ## How to enable Touchpoint for your organisation
 
-To enable Touchpoint for your organisation, you will need to add a new Appregistry extension. For more information on Appregistry, see [here](https://docs.st.collab.cloud/admin/appreg/){target="_blank"}.
+To enable Touchpoint for your organisation, you will need to add a new Appregistry extension. For more information on Appregistry, see [here](../extensions/appreg.md){target="_blank"}.
 
 ## Example
 

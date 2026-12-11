@@ -101,7 +101,7 @@ We are working on bringing it back as soon as possible.
 
 **Added**
 
-- Report to chain see [here](/admin/report-to-chain)
+- Report to chain see [here](report-to-chain.md)
 
 #### 2024-08-24
 
