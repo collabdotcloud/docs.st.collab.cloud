@@ -1,6 +1,6 @@
 # Action required before 17 November: Google Chrome is removing XSLT, and what this means for HCL Connections
 
-HCL has published a support article [KB0135340](https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135340&table=kb_knowledge&searchTerm=KB0135340) about a change in Google Chrome that will affect HCL Connections 7.0 and 8.0 (all CRs). Here is what's happening, what's affected, and what to do.
+HCL has published a support article [KB0135422](https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135422) about a change in Google Chrome that will affect HCL Connections 7.0 and 8.0 (all CRs). Here is what's happening, what's affected, and what to do.
 
 ## What is changing?
 
