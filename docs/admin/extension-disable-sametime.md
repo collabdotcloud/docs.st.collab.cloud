@@ -1,6 +1,6 @@
 # Disable Sametime integration
 
-If you want to remove the Sametime integratino that sits bottom right on the page inside connections, please follow this document. It wil show you how to disable it.
+If you want to remove the Sametime integration that sits bottom right on the page inside connections, please follow this document. It wil show you how to disable it.
 
 ![Sametime Integration](/assets/images/extensions/disable-sametime.png)
 

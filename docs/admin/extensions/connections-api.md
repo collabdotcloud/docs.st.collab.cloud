@@ -146,7 +146,7 @@ As long as your session is active and the cookie is set in the request, you will
 
 In this example, we are searching for users named Bob.
 
-We use the Profiles search API, as documented [here](https://ds_infolib.hcltechsw.com/ldd/lcwiki.nsf/xpAPIViewer.xsp?lookupName=HCL+Connections+6.5+API+Documentation#action=openDocument&res_title=Searching_Profiles_programmatically_65&content=apicontent){target="_blank"}.
+We use the Profiles search API, as documented [here](https://ds-infolib.hcltechsw.com/ldd/lcwiki.nsf/xpAPIViewer.xsp?lookupName=HCL+Connections+8.0+API+Documentation#action=openDocument&res_title=Searching_Profiles_programmatically_80&content=apicontent){target="_blank"}.
 
 * Request
         GET https://YOUR_TENANT.collab.cloud/profiles/atom/search.do?name=Bob
@@ -227,13 +227,13 @@ URL=https://threethirdseu.collab.cloud
 TOKEN_ENDPOINT=https://logineu.collab.cloud
 
 DATA="grant_type=password&client_id=$CLIENT_ID&client_secret=$CLIENT_SECRET&password=$PASSWORD&username=$USERNAME"
-curl -o req1.json -k -H "Content-Type: application/x-www-form-urlencoded" --data $DATA $TOKEN_ENDPOINT/auth/realms/threet/protocol/openid-connect/token -X POST
+curl -o req1.json -H "Content-Type: application/x-www-form-urlencoded" --data $DATA $TOKEN_ENDPOINT/auth/realms/threet/protocol/openid-connect/token -X POST
 
 TOKEN=`jq '.access_token' req1.json`
 TOKEN2=${TOKEN%\"}
 TOKEN2=${TOKEN2#\"}
-NONCE=`curl -k -H "Authorization: Bearer $TOKEN2" $URL/files/oauth/api/nonce -X GET -c cookies.txt`
-curl -o myuserlibrary.xml -b cookies.txt -k $URL/files/basic/api/myuserlibrary/feed?includePath=true&includeQuota=true&ps=10&sortBy=updated 
+NONCE=`curl -H "Authorization: Bearer $TOKEN2" $URL/files/oauth/api/nonce -X GET -c cookies.txt`
+curl -o myuserlibrary.xml -b cookies.txt $URL/files/basic/api/myuserlibrary/feed?includePath=true&includeQuota=true&ps=10&sortBy=updated 
 
 ```
 

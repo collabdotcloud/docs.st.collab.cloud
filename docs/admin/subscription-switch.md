@@ -8,7 +8,7 @@ A click on that button opens the dialog.
 
 ![Last login](/assets/images/screen-shots/admin/subscription-switch-dialog1.png)
 
-Open the availabe options via "Switch with Subscription".
+Open the available options via "Switch with Subscription".
 
 ![Last login](/assets/images/screen-shots/admin/subscription-switch-dialog2.png)
 

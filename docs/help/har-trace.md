@@ -6,7 +6,7 @@ HAR is short for HTTP Archive and it is a way to monitor the information that is
 
 An HAR trace can identify performance issues, slow load times and page rendering problems.
 
-The main beneift of an HAR trace is that it can be completed in any browser at any time.
+The main benefit of an HAR trace is that it can be completed in any browser at any time.
 
 Different browsers such as Chrome, Firefox, Safari and Edge will have slightly different user interface designs however the functionality is the same.
 

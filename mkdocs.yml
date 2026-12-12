@@ -153,15 +153,15 @@ nav:
       - Troubleshooting & Support: help/troubleshooting-support.md
       - Clean Browser Cookies: users/cookies/clean-cookies.md
       - Using the Support Portal: help/using-the-support-portal.md
-      - Reset you Support Portal password: help/reset-support-password.md
+      - Reset your Support Portal password: help/reset-support-password.md
       - Collecting an HAR Trace: help/har-trace.md
       - Downloads & Release Notes:
           - Downloads: help/downloads.md
           - Release Notes: help/release-notes.md
 
   - Known Issues:
-      - "": help/chrome-2026.md
-      - Knwon issues: help/known-issues.md
+      - Chrome and XSLT: help/chrome-2026.md
+      - Known issues: help/known-issues.md
       - Events Widget: help/events-widget.md
   - Faq:
       - "Q&A": help/faq.md

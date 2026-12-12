@@ -5,13 +5,13 @@
 - change css settings (color,sizes,...)
 - change the logo (see Example 1)
 - add widgets or additional functions (advanced javascript customizations)
-- add additonal links in the header
+- add additional links in the header
 
 ## What do you need
 
 - time
 - CSS and JavaScript know-how
-- Browser with WebDeveloper Exensions
+- Browser with WebDeveloper Extensions
 - [Chrome User CSS extension](https://chrome.google.com/webstore/detail/user-css/okpjlejfhacmgjkmknjhadmkdbcldfcb?hl=de){target="_blank"}
 - coffee or tea
 
@@ -19,11 +19,11 @@
 
 Examples are a good way to start.
 
-## Example 1: Componay Logo
+## Example 1: Company Logo
 
 You need:
 
-- a logo, size 120px X 35px or similiar
+- a logo, size 120px X 35px or similar
 - a json file
 
 Steps:
@@ -63,7 +63,7 @@ Steps:
 }
 ```
 
-This json is used to register the customization in the [app registry](/admin/appreg).
+This json is used to register the customization in the [app registry](appreg.md).
 A reference and examples are located in [HCL Connections UI components](https://github.com/HCL-TECH-SOFTWARE/connections-ui-docs){target="_blank"}
 
 ### Result

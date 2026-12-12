@@ -18,11 +18,11 @@ Go to Tab preferences and in the tabs below to Windows Management. Set the optio
 
 ### Create and assign the policy to Users or Groups to disable function "activities" on Connection Plugin for HCL Notes
 
-Go to addressbook within your Domino Adminisrator and go to Policies to create a new Policy which we can assign to users. Set a new name for the Policy, policy typ set to Explicit and add a description to it.
+Go to addressbook within your Domino Administrator and go to Policies to create a new Policy which we can assign to users. Set a new name for the Policy, policy typ set to Explicit and add a description to it.
 
 ![Configure](/assets/images/screen-shots/connections-plugin/admin-policy-connectionplugin-notes8.png)
 
-In the Basic Tab add a new Policy name, policy type (Explicit) and add a description to it. Go to Setting Type in Section Desktop and select "activities" trom the drop down menu.
+In the Basic Tab add a new Policy name, policy type (Explicit) and add a description to it. Go to Setting Type in Section Desktop and select "activities" from the drop down menu.
 
 ![Configure](/assets/images/screen-shots/connections-plugin/admin-policy-connectionplugin-notes9.png)
 

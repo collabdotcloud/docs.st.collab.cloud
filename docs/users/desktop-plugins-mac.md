@@ -4,7 +4,7 @@
 
 ### Download
 
-The desktop plugins allow you to sync data locally on your computer and integrate in the operating system. There are 2 versions of them. 1 for Windows and 1 for Mac. You can download those [here](https://docs.st.collab.cloud/help/downloads/)
+The desktop plugins allow you to sync data locally on your computer and integrate in the operating system. There are 2 versions of them. 1 for Windows and 1 for Mac. You can download those [here](../help/downloads.md)
 
 ### Setup
 
@@ -26,7 +26,7 @@ Confirm with **_Create_**
 
 ![install](/assets/images/screen-shots/mail/macplugin5.jpg)
 
-### Add you Communities
+### Add your Communities
 
 As the list of communities was stored on the client they could not be migrated, you will have to add them again
 

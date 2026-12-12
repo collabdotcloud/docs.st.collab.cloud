@@ -6,7 +6,7 @@ Sametime Meeting is available for customers with enabled Sametime Premium subscr
 
 ### Integration and Single Sign On
 
-Integration into collab.cloud environment as well as Single Sign On is only available within Connections 8 Single Tenant environment. For current Connections MT environment authentication to Sametime Meeting happens with separate login (same authentication data).
+Sametime Meeting is integrated into your collab.cloud environment and uses Single Sign On.
 
 ### Accessing Sametime Meeting
 

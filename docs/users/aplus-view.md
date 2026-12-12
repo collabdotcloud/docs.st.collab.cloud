@@ -40,7 +40,7 @@ ___
 
 Add tasks to your activity by clicking **_Add a Card_** at the bottom of the lists.
 
-Add lists to your activity by clicing **_Add a List_** at the bottom of the activity.
+Add lists to your activity by clicking **_Add a List_** at the bottom of the activity.
 
 ![Add cards and lists](/assets/images/screen-shots/aplus/aplus-add.png)
 

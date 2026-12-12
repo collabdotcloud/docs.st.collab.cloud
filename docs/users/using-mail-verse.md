@@ -1,4 +1,4 @@
-# ![Verse Logo](/assets/images/HCL_Verse.png){:height="28"} Using Mail & Verse
+# ![Verse Logo](/assets/images/HCL_Verse_Master.png){:height="28"} Using Mail & Verse
 
 ### Using Mail
 
@@ -8,4 +8,4 @@ Coming soon!
 
 Coming soon!
 
-Go to [HCL's Verse Documentation site](https://help.hcltechsw.com/verse_onprem/1.0.9/user/welcometoibmverse.html){target="_blank"} for more information
+Go to [HCL's Verse Documentation site](https://help.hcl-software.com/verse_onprem/1.0.9/user/welcometoibmverse.html){target="_blank"} for more information

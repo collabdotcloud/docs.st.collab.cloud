@@ -13,5 +13,5 @@ The Sharepoint site for your community needs to be set in the community properti
 
 ## Troubleshooting
 
-The sharepoint widget requires you to be allready logged in your sharepoint site.
+The sharepoint widget requires you to be already logged in your sharepoint site.
 ![Not logged in](/assets/images/admin/sharepoint/not-logged-in.png)

@@ -4,12 +4,12 @@
 
 ### Where to find the software
 
-The Connections Addon Installer for Windows can be found on our [downloads page](https://docs.st.collab.cloud/help/downloads/)
-For Mac the Addon is allready inplemented in HCL Notes V12.
+The Connections Addon Installer for Windows can be found on our [downloads page](../help/downloads.md)
+For Mac the Addon is already implemented in HCL Notes V12.
 
 ### How to install the software
 
-Either you follow the guide below or you go to the [HCL documentation website](hhttps://opensource.hcltechsw.com/connections-doc/v8-cr5/connectors/admin/Files_plug-in_installation.html){target="_blank"}
+Either you follow the guide below or you go to the [HCL documentation website](https://opensource.hcltechsw.com/connections-doc/v8-cr5/connectors/admin/Files_plug-in_installation.html){target="_blank"}
 
 After downloading the software, unzip the file (ConnectionsAddonInstaller.zip) to a desired folder. To upgrade or install the HCL Connections Plug-ins for HCL Notes go to the Folder and double click the setup.exe file. Depending on your security settings, you will have to run the installation as administrator.
 
@@ -78,7 +78,7 @@ Open the Menu on the upper right corner of the window Files and you will find mo
 
 ![Install](/assets/images/screen-shots/connections-plugin/OptionConnectionsPlugin5.png)
 
-You can now add files by using drag and drop. This can be done to upload new documents to your files ore adding files for mail attachements.
+You can now add files by using drag and drop. This can be done to upload new documents to your files ore adding files for mail attachments.
 
 ![Install](/assets/images/screen-shots/connections-plugin/OptionConnectionsPlugin2.png)
 

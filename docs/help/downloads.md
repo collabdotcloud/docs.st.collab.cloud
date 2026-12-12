@@ -9,14 +9,14 @@ For access to the entitled software you'll find a link to the downloads in your 
 ## Download links
 
 The downloads are accessible in the Admin-App or through the direct url:
-[https://downloads-instance.collab.cloud](about:blank) or [https://instance.collab.cloud/downloads](about:blank)
+`https://downloads-instance.collab.cloud` or `https://instance.collab.cloud/downloads`
 where instance is the first part of your connections url.
-Those links require authentication. You're OrgAdmin has access.
+Those links require authentication. Your OrgAdmin has access.
 
 example:
 
-- Connections URL: [https://threethirds.collab.cloud](about:blank)
-- => Downloads Url [https://downlaods-threethirds.collab.cloud](about:blank) or [https://threethirds.collab.cloud/downloads](about:blank)
+- Connections URL: `https://threethirds.collab.cloud`
+- => Downloads Url `https://downloads-threethirds.collab.cloud` or `https://threethirds.collab.cloud/downloads`
 
 ---
 
@@ -24,4 +24,4 @@ example:
 
 [Apple App Store](https://apps.apple.com/us/app/hcl-connections/id450533489){target="_blank"}
 
-[Android App Store](https://play.google.com/store/apps/details?id=com.ibm.lotus.connections.mobile&hl=en){target="_blank"}
+[Android App Store](https://play.google.com/store/apps/details?id=com.hcl.lotus.connections.mobile&hl=en){target="_blank"}

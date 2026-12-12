@@ -4,7 +4,7 @@
 
 **Version 21.07 (July, 2021) update**
 
-- Allow multi-select operatons in sync folder
+- Allow multi-select operations in sync folder
 - Customer reported problems and bug fixes
     - Drag file from namespace into browser drop target fails. Fixed for IE, Chrome, and Edge browsers. Firefox uses a different drop type and will not work with the plugin.
     - Local create and updated timestamps not always set correctly When uploading files and folders from the windows plugin, the new item on the server did not always reflect the local create and updated timestamps.
@@ -22,7 +22,7 @@
 
 **Version 21.07 (July, 2021) update (included in the August update)**
 
-- Allow multi-select operatons in sync folder
+- Allow multi-select operations in sync folder
 - Customer reported problems and bug fixes
     - Added a policy entry that can be used to set the default Sync folder name (DefaultSyncFolderName)
     - Sync issues with temp files. Code was attempting to sync temporary files which should have been ignored.

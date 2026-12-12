@@ -22,7 +22,7 @@ Once logged in to mail application Verse/iNotes the Sametime plugin can be found
 
 ### Using Sametime from Notes
 
-[Notes Client Setup](https://docs.st.collab.cloud/admin/admin-sametime/)
+[Notes Client Setup](../admin/authentication/admin-sametime.md)
 
 ### Using Sametime from Standalone client
 
@@ -61,8 +61,6 @@ After restart the login page will appear. Put in your email address and password
 
 ### Using Sametime from Mobile & Table Devices
 
-Attention: As of now the iOS Sametime app is not working. The working app will be released by HCL end June 2020 !!
-
 The mobile app to be installed in HCL Sametime. It can be found in Android store as well as in Apple store for iOS devices.
 To enable mobile chat add a new Community and add the appropriate data there:
 
@@ -81,4 +79,4 @@ Save the settings and login to chat.
 
 ![Mobile Settings](/assets/images/screen-shots/sametime/mobile-settings.png){:width="50%"}
 
-Go to [HCL's Sametime Documentation site](https://help.hcltechsw.com/sametime/sametime_welcome.html){target="_blank"} for more information.
+Go to [HCL's Sametime Documentation site](https://help.hcl-software.com/sametime/sametime_welcome.html){target="_blank"} for more information.

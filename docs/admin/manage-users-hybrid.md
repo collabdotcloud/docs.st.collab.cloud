@@ -32,13 +32,13 @@ The Directory Sync process will detect changes in the Domino Directory and perfo
 * Modify basic name information for a user such as First/Last name, email address. (see Updating User Info)
 * Remove _Clustered Mail Cloud_ license from any users who have been deleted from the Domino Directory and set the user status to `Inactive`
 
-> ** The 3 minute Sync heartbeat is being rolled out during May 2021. This will be the default setting but may differ in your Organiztion. Please log a support ticket via [support@collab.cloud](mailto:support@collab.cloud) for more information.
+> ** The 3 minute Sync heartbeat is the default setting but may differ in your Organization. Please log a support ticket via [support@collab.cloud](mailto:support@collab.cloud) for more information.
 
 </br>
 After the sync process has created/updated the user in the Admin App - you can then set a password and (if required) assign a Connections or other license. </br></br>
     ![domreg-adminapp](/assets/images/screen-shots/admin/domreg-adminapp.png)
 
-You may also notice that the _Shortname/UserID_ field in the Person Document is updated with a unique number or univeral ID value.
+You may also notice that the _Shortname/UserID_ field in the Person Document is updated with a unique number or universal ID value.
 
 * For users migrated from IBM Cloud it may be a value like `200112345`
 * For new users it may be a value like `60474dad-d943-404c-8e1a-fb096bc54716`
@@ -76,7 +76,7 @@ Clicking the reset password button gives you 2 options as follows:
 ## Updating User Info in Domino Directory
 
 Name changes (such as firstname., lastname and email address) performed via the Domino Administrations Process (adminP) will be synchronized with the _collab.cloud_ Admin App.</br>
-**If the user has a Connections license - additonal steps are required**.
+**If the user has a Connections license - additional steps are required**.
 
 If you are renaming a mail & Connections user, you need to log into the Admin App to perform a re-save to update the Connections Profile:
 

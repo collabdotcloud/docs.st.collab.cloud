@@ -31,7 +31,7 @@ In the search box (1) enter **collab.cloud** then select the site (2) and hit **
 
 ## Edge
 
-[Remove Cookies for a site](https://support.microsoft.com/en-us/windows/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use-168dab11-0753-043d-7c16-ede5947fc64d#bkmk_deletecookiesfromaspecificwebsite){target="_blank"}
+[Remove Cookies for a site](https://support.microsoft.com/en-us/edge/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use){target="_blank"}
 
 Open the Settings Page and goto **Cookies and site permissions** -> **Manage and delete cookies and site data**
 

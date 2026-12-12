@@ -9,17 +9,10 @@ The static files for the website are served out from the `gh-pages` branch.
 ### Setup
 
 1. Clone this repo or issue `git pull` to get the latest
-2. Install mkdocs & mkdocs-material as per [these instructions](https://squidfunk.github.io/mkdocs-material/getting-started/#installation) (Please make sure use pip3 to install both of mkdocs & mkdocs-material instead of pip)
-3. Install [mkdocs-redirects](https://pypi.org/project/mkdocs-redirects/)
+2. Install mkdocs, mkdocs-material and mkdocs-redirects:
 
     ```sh
-    pip install mkdocs-redirects
-    ```
-
-    or
-
-    ```sh
-    pip3 install mkdocs-redirects
+    pip3 install -r requirements.txt
     ```
 
 ### General guide
@@ -54,13 +47,15 @@ Browse to [http://127.0.0.1:8000](http://127.0.0.1:8000)
 
 ### Publishing
 
-1. Directly commit any changes to the master branch to publish a new version of the website. This includes editing md files or config in `mkdocs.yml` and adding new pages and assets.
+1. Open a pull request against the `main` branch. This includes editing md files or config in `mkdocs.yml` and adding new pages and assets.
 
-2. Then the site must be generated and committed by issuing:
+2. After the pull request is merged, publish from an up-to-date `main`:
 
     ```sh
-    mkdocs gh-deploy
+    ./publish.sh
     ```
+
+Do not run `mkdocs gh-deploy` by hand: it publishes whatever is checked out. See [README-PUBLISH.md](README-PUBLISH.md) for what the script does.
 
 ## More info
 
